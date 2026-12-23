@@ -1,0 +1,6 @@
+dev/
+__pycache__/
+claim-code.txt
+*.tgz
+transcripts*.tar.gz
+bundle*.tar.gz
